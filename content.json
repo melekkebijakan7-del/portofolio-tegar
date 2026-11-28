@@ -1,0 +1,926 @@
+{
+ "profile": {
+  "name": "Tegar Fransciskus Silalahi, S.H.",
+  "photo": "assets/img/portrait.jpg",
+  "tag": {
+   "id": "Medan, Sumatera Utara · Terbuka untuk kerja",
+   "en": "Medan, North Sumatra · Open to work"
+  },
+  "lead": {
+   "id": "Lulusan hukum yang terbiasa bekerja di dua dunia: ruang kontrak dan meja rekrutmen. Saya menerjemahkan pasal menjadi proses kerja yang rapi, dari menimbang risiko sebuah perjanjian sampai memastikan kandidat yang tepat bertemu tim yang tepat.",
+   "en": "A law graduate at home in two worlds: the contract room and the hiring desk. I turn legal provisions into tidy workflows, from weighing the risk in an agreement to making sure the right candidate meets the right team."
+  },
+  "roles": {
+   "id": [
+    "Legal & Compliance",
+    "Talent Acquisition",
+    "Administrasi SDM",
+    "Dukungan Hukum Korporat"
+   ],
+   "en": [
+    "Legal & Compliance",
+    "Talent Acquisition",
+    "HR Administration",
+    "Corporate Legal Support"
+   ]
+  },
+  "about": {
+   "id": [
+    "Saya Tegar. Perjalanan saya dimulai dari ruang kuliah hukum di Universitas Medan Area, berlanjut ke Pendidikan Khusus Profesi Advokat bersama Peradi, dan kini ke Magister Ilmu Hukum di Universitas Sumatera Utara. Di sela itu saya belajar langsung di lapangan: mengawal kontrak dan kepatuhan di platform streaming Vidio, menjaga arsip institusi di Bank Indonesia Sumatera Utara, menjalankan rekrutmen di Indonesia Recruiter, dan mengelola fasilitas kantor di Merry Riana Group.",
+    "Dari sana saya terbiasa bekerja teliti dengan dokumen sensitif, membaca risiko di balik klausul, sekaligus berkomunikasi baik dengan kandidat, vendor, dan tim internal. Bagi saya hukum bukan sekadar aturan, melainkan cara membuat organisasi berjalan adil, tertib, dan manusiawi."
+   ],
+   "en": [
+    "I am Tegar. My path began in the law lecture halls of Universitas Medan Area, continued through the Advocate Professional Education with Peradi, and now leads to a Master of Laws at Universitas Sumatera Utara. Along the way I learned on the job: handling contracts and compliance at the streaming platform Vidio, safeguarding institutional records at Bank Indonesia North Sumatra, running recruitment at Indonesia Recruiter, and managing office facilities at Merry Riana Group.",
+    "That taught me to work carefully with sensitive documents, to read the risk behind a clause, and to communicate well with candidates, vendors and internal teams. To me, law is not just rules; it is a way to keep an organization fair, orderly and humane."
+   ]
+  },
+  "photo2": "assets/img/pasfoto.jpg"
+ },
+ "social": {
+  "email": "tegarfransciskussilalahi@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/tegar-fransciskus-silalahi",
+  "linkedinName": "tegar-fransciskus-silalahi",
+  "instagram": "https://www.instagram.com/mochalaze__",
+  "instagramName": "@mochalaze__",
+  "facebook": "https://www.facebook.com/share/1CRkCap5o9/",
+  "facebookName": "Tegar Fransciskus Silalahi",
+  "whatsapp": "6282361171427",
+  "whatsappName": "+62 823-6117-1427"
+ },
+ "sections": [
+  {
+   "k": "about",
+   "on": true
+  },
+  {
+   "k": "skills",
+   "on": true
+  },
+  {
+   "k": "achievements",
+   "on": true
+  },
+  {
+   "k": "exp",
+   "on": true
+  },
+  {
+   "k": "edu",
+   "on": true
+  },
+  {
+   "k": "certs",
+   "on": true
+  },
+  {
+   "k": "gallery",
+   "on": true
+  },
+  {
+   "k": "cv",
+   "on": true
+  },
+  {
+   "k": "contact",
+   "on": true
+  }
+ ],
+ "stats": [
+  {
+   "n": 93,
+   "s": "",
+   "label": {
+    "id": "Nilai akhir magang Indonesia Recruiter (Sangat Baik)",
+    "en": "Final internship score, Indonesia Recruiter (Very Good)"
+   },
+   "max": 100
+  },
+  {
+   "n": 4.8,
+   "s": "/5",
+   "label": {
+    "id": "Rata-rata skor kepuasan sebagai Facility Officer",
+    "en": "Average satisfaction score as Facility Officer"
+   },
+   "max": 5
+  },
+  {
+   "n": 100,
+   "s": "%",
+   "label": {
+    "id": "Permintaan kerja internal selesai tepat waktu",
+    "en": "Internal work requests completed on time"
+   },
+   "max": 100
+  },
+  {
+   "n": 4,
+   "s": "",
+   "label": {
+    "id": "Magang & penempatan kerja",
+    "en": "Internships & work placements"
+   },
+   "max": 0
+  }
+ ],
+ "services": [
+  {
+   "title": {
+    "id": "Hukum Korporat & Kontrak",
+    "en": "Corporate Law & Contracts"
+   },
+   "text": {
+    "id": "Menyusun, meninjau, dan menegosiasikan perjanjian kemitraan vendor, aliansi strategis, serta akuisisi hak siar.",
+    "en": "Drafting, reviewing and negotiating vendor partnerships, strategic alliances and broadcast-rights agreements."
+   },
+   "icon": "scales"
+  },
+  {
+   "title": {
+    "id": "Kepatuhan Regulasi",
+    "en": "Regulatory Compliance"
+   },
+   "text": {
+    "id": "UU ITE, UU PDP, UU Ketenagakerjaan, pembaruan Syarat & Ketentuan, serta pengelolaan lisensi PSE/OSS.",
+    "en": "UU ITE, UU PDP, Labor Law, Terms & Conditions updates and PSE/OSS license management."
+   },
+   "icon": "shield"
+  },
+  {
+   "title": {
+    "id": "Hak Kekayaan Intelektual",
+    "en": "Intellectual Property"
+   },
+   "text": {
+    "id": "Pengelolaan aset HKI, opini hukum atas risiko fitur bisnis baru dan peluncuran produk.",
+    "en": "IP asset management and legal opinions on risks of new business features and product launches."
+   },
+   "icon": "book"
+  },
+  {
+   "title": {
+    "id": "Talent Acquisition",
+    "en": "Talent Acquisition"
+   },
+   "text": {
+    "id": "Sourcing, wawancara, administrasi penawaran kerja, hingga koordinasi onboarding secara end-to-end.",
+    "en": "Sourcing, interviews, offer administration and onboarding coordination, end to end."
+   },
+   "icon": "users"
+  },
+  {
+   "title": {
+    "id": "Administrasi SDM & Data",
+    "en": "HR Administration & Data"
+   },
+   "text": {
+    "id": "Database kandidat dan karyawan, sistem manajemen dokumen, serta digitalisasi arsip.",
+    "en": "Candidate and employee databases, document management systems and archive digitization."
+   },
+   "icon": "doc"
+  },
+  {
+   "title": {
+    "id": "Fasilitas & K3",
+    "en": "Facilities & OHS"
+   },
+   "text": {
+    "id": "Inspeksi harian pencahayaan, sanitasi, dan keamanan sesuai standar K3; koordinasi vendor dan perbaikan.",
+    "en": "Daily inspections of lighting, sanitation and security to OHS standards; vendor and repair coordination."
+   },
+   "icon": "building"
+  }
+ ],
+ "chips": {
+  "id": [
+   "UU Ketenagakerjaan",
+   "UU ITE",
+   "UU PDP",
+   "K3",
+   "Legal Drafting",
+   "Negosiasi Kontrak",
+   "Riset Hukum",
+   "Penilaian Risiko",
+   "Manajemen HKI",
+   "Screening & Wawancara",
+   "Koordinasi Onboarding",
+   "HRIS & Database",
+   "Pengarsipan Digital",
+   "Microsoft Office",
+   "Komunikasi & Negosiasi",
+   "Manajemen Stakeholder",
+   "Ketelitian",
+   "Adaptabilitas",
+   "Bahasa Indonesia (Native)",
+   "English (Professional)"
+  ],
+  "en": [
+   "UU Ketenagakerjaan",
+   "UU ITE",
+   "UU PDP",
+   "K3",
+   "Legal Drafting",
+   "Contract Negotiation",
+   "Legal Research",
+   "Risk Assessment",
+   "IP Management",
+   "Screening & Interviews",
+   "Onboarding",
+   "HRIS & Database",
+   "Digital Archiving",
+   "Microsoft Office",
+   "Communication & Negotiation",
+   "Stakeholder Management",
+   "Attention to Detail",
+   "Adaptability",
+   "Bahasa Indonesia (Native)",
+   "English (Professional)"
+  ]
+ },
+ "experience": [
+  {
+   "date": {
+    "id": "Agu 2025 – Nov 2025",
+    "en": "Aug 2025 – Nov 2025"
+   },
+   "title": {
+    "id": "Facility Officer",
+    "en": "Facility Officer"
+   },
+   "company": {
+    "id": "Merry Riana Group",
+    "en": "Merry Riana Group"
+   },
+   "logo": "",
+   "bullets": {
+    "id": [
+     "Mengelola fasilitas kantor dan standar lingkungan kerja; skor kepuasan rata-rata 4.8/5.0.",
+     "Inspeksi harian pencahayaan, sanitasi, keamanan, dan kebersihan sesuai standar K3.",
+     "Mengoordinasikan perbaikan darurat dan menyelesaikan 100% permintaan kerja internal tepat waktu."
+    ],
+    "en": [
+     "Managed office facilities and workplace standards, reaching an average satisfaction score of 4.8/5.0.",
+     "Daily inspections of lighting, sanitation, security and cleanliness to OHS (K3) standards.",
+     "Coordinated emergency repairs and closed 100% of internal work requests on time."
+    ]
+   }
+  },
+  {
+   "date": {
+    "id": "Mar 2025 – Jul 2025",
+    "en": "Mar 2025 – Jul 2025"
+   },
+   "title": {
+    "id": "Magang – Talent Acquisition Specialist",
+    "en": "Talent Acquisition Specialist – Intern"
+   },
+   "company": {
+    "id": "PT Indonesia Recruiter",
+    "en": "PT Indonesia Recruiter"
+   },
+   "logo": "assets/logo/indonesia-recruiter.png",
+   "bullets": {
+    "id": [
+     "Mengelola rekrutmen end-to-end: sourcing, wawancara kandidat, hingga koordinasi onboarding.",
+     "Mengelola administrasi rekrutmen, termasuk dokumentasi penawaran kerja dan berkas ketenagakerjaan.",
+     "Mengorganisir data kandidat ke database perusahaan dan membangun sistem manajemen dokumen yang meningkatkan akurasi data.",
+     "Nilai akhir magang 93 (Sangat Baik) menurut surat keterangan perusahaan."
+    ],
+    "en": [
+     "Ran end-to-end recruitment: sourcing, candidate interviews and onboarding coordination.",
+     "Handled recruitment administration, including offer documents and employment files.",
+     "Organized candidate data into the company database and built a document management system that improved data accuracy.",
+     "Final internship score of 93 (Very Good) per the company's internship letter."
+    ]
+   }
+  },
+  {
+   "date": {
+    "id": "Jun 2023",
+    "en": "Jun 2023"
+   },
+   "title": {
+    "id": "Magang – Arsip",
+    "en": "Archives Intern"
+   },
+   "company": {
+    "id": "Kantor Perwakilan Bank Indonesia Provinsi Sumatera Utara",
+    "en": "Bank Indonesia Representative Office, North Sumatra"
+   },
+   "logo": "assets/logo/bi.png",
+   "bullets": {
+    "id": [
+     "Mengklasifikasikan dan mendigitalisasi dokumen institusional ke format PDF dengan standar penamaan baku.",
+     "Mengelola permintaan dokumen dan melacak pergerakannya dengan kartu kendali demi keamanan dan kerahasiaan data."
+    ],
+    "en": [
+     "Classified and digitized institutional documents into PDF with a standard naming convention.",
+     "Handled document requests and tracked movement with control cards to protect data security and confidentiality."
+    ]
+   }
+  },
+  {
+   "date": {
+    "id": "Jul 2022 – Des 2022",
+    "en": "Jul 2022 – Dec 2022"
+   },
+   "title": {
+    "id": "Magang – Legal Staff (Anti-Piracy & Compliance)",
+    "en": "Legal Staff Intern (Anti-Piracy & Compliance)"
+   },
+   "company": {
+    "id": "PT Vidio Dot Com",
+    "en": "PT Vidio Dot Com"
+   },
+   "logo": "assets/logo/vidio.png",
+   "bullets": {
+    "id": [
+     "Menyusun, meninjau, dan menegosiasikan perjanjian akuisisi hak siar, kemitraan vendor, dan aliansi strategis.",
+     "Memastikan kepatuhan platform terhadap UU ITE dan UU PDP, memperbarui Syarat & Ketentuan, mengelola lisensi PSE/OSS.",
+     "Mengelola aset HKI dan memberi opini hukum atas risiko fitur bisnis baru dan peluncuran produk."
+    ],
+    "en": [
+     "Drafted, reviewed and negotiated broadcast-rights acquisition, vendor and strategic-alliance agreements.",
+     "Kept the platform compliant with UU ITE and UU PDP, updated Terms & Conditions and managed PSE/OSS licenses.",
+     "Managed IP assets and gave legal opinions on risks of new features and product launches."
+    ]
+   }
+  },
+  {
+   "date": {
+    "id": "Agu 2021 – Des 2021",
+    "en": "Aug 2021 – Dec 2021"
+   },
+   "title": {
+    "id": "Kampus Mengajar Angkatan 2",
+    "en": "Kampus Mengajar Batch 2"
+   },
+   "company": {
+    "id": "Kampus Merdeka · SD Negeri 060755",
+    "en": "Kampus Merdeka · SD Negeri 060755"
+   },
+   "logo": "assets/logo/kampus-mengajar.png",
+   "bullets": {
+    "id": [
+     "Mendukung administrasi dan pengelolaan berkas di sekolah, yang berkontribusi terhadap efektivitas operasional.",
+     "Menerapkan program literasi yang membantu siswa dalam mengembangkan keterampilan dasar."
+    ],
+    "en": [
+     "Supported school administration and file management, contributing to operational effectiveness.",
+     "Ran a literacy program that helped students develop basic skills."
+    ]
+   }
+  }
+ ],
+ "education": [
+  {
+   "title": {
+    "id": "Pascasarjana – Universitas Sumatera Utara",
+    "en": "Postgraduate – Universitas Sumatera Utara"
+   },
+   "place": {
+    "id": "Magister Ilmu Hukum · 2026 – sekarang",
+    "en": "Master of Laws · 2026 – Present"
+   },
+   "logo": "assets/logo/usu.svg",
+   "note": {
+    "id": "Sedang menempuh pendidikan.",
+    "en": "Currently enrolled."
+   }
+  },
+  {
+   "title": {
+    "id": "Sarjana – Universitas Medan Area",
+    "en": "Bachelor's Degree – Universitas Medan Area"
+   },
+   "place": {
+    "id": "Sarjana Hukum (S.H.) · 2019 – 2023",
+    "en": "Bachelor of Laws (S.H.) · 2019 – 2023"
+   },
+   "logo": "assets/logo/uma.png",
+   "note": {
+    "id": "Lulus 2023. Ijazah, transkrip, dan foto wisuda ada di bagian Sertifikat dan Galeri.",
+    "en": "Graduated 2023. Diploma, transcript and graduation photo are in the Certificates and Gallery sections."
+   }
+  },
+  {
+   "title": {
+    "id": "Pendidikan Khusus Profesi Advokat (PKPA)",
+    "en": "Advocate Professional Education (PKPA)"
+   },
+   "place": {
+    "id": "Peradi · 2025",
+    "en": "Peradi · 2025"
+   },
+   "logo": "assets/logo/peradi.png",
+   "note": {
+    "id": "Sertifikat tersedia di bagian Sertifikat.",
+    "en": "Certificate available in the Certificates section."
+   }
+  },
+  {
+   "title": {
+    "id": "Praktik Legal Drafting",
+    "en": "Legal Drafting Practice"
+   },
+   "place": {
+    "id": "Universitas Medan Area · 11–16 Jul 2022",
+    "en": "Universitas Medan Area · 11–16 Jul 2022"
+   },
+   "logo": "assets/logo/uma.png",
+   "note": {
+    "id": "Nilai 89.0 (A): penyusunan naskah akademik, rancangan, dan penjelasan peraturan daerah.",
+    "en": "Score 89.0 (A): drafting academic papers, bills and explanatory memoranda for regional regulations."
+   }
+  },
+  {
+   "title": {
+    "id": "Praktik Mediator / Mediasi",
+    "en": "Mediator / Mediation Practice"
+   },
+   "place": {
+    "id": "Universitas Medan Area · 11–16 Jul 2022",
+    "en": "Universitas Medan Area · 11–16 Jul 2022"
+   },
+   "logo": "assets/logo/uma.png",
+   "note": {
+    "id": "Nilai 90.0 (A): pendekatan para pihak, mediasi ADR, mediasi PPHI, dan mediasi BPSK.",
+    "en": "Score 90.0 (A): approaching the parties, ADR mediation, industrial relations (PPHI) and consumer dispute (BPSK) mediation."
+   }
+  },
+  {
+   "title": {
+    "id": "Praktik Pembuatan Akta",
+    "en": "Deed-Making Practice"
+   },
+   "place": {
+    "id": "Universitas Medan Area · 11–16 Jul 2022",
+    "en": "Universitas Medan Area · 11–16 Jul 2022"
+   },
+   "logo": "assets/logo/uma.png",
+   "note": {
+    "id": "Nilai 87.5 (A): akta jual beli, akta wasiat dan hibah, serta akta bentuk-bentuk usaha.",
+    "en": "Score 87.5 (A): sale-and-purchase deeds, wills and grant deeds, and business-entity deeds."
+   }
+  },
+  {
+   "title": {
+    "id": "Beasiswa Bank Indonesia",
+    "en": "Bank Indonesia Scholarship"
+   },
+   "place": {
+    "id": "2022",
+    "en": "2022"
+   },
+   "logo": "assets/logo/bi.png",
+   "note": {
+    "id": "Penerima beasiswa atas prestasi akademik dan keterlibatan sosial.",
+    "en": "Awarded for academic achievement and social involvement."
+   }
+  },
+  {
+   "title": {
+    "id": "GenBI Komisariat Universitas Medan Area",
+    "en": "GenBI, Universitas Medan Area Chapter"
+   },
+   "place": {
+    "id": "2022 – 2023",
+    "en": "2022 – 2023"
+   },
+   "logo": "assets/logo/genbi.png",
+   "note": {
+    "id": "Anggota Divisi Kewirausahaan; aktif di program pemberdayaan masyarakat.",
+    "en": "Member of the Entrepreneurship Division; active in community empowerment programs."
+   }
+  }
+ ],
+ "certs": [
+  {
+   "img": "assets/sertifikat/ijazah.jpg",
+   "pdf": "assets/dokumen/ijazah.pdf",
+   "title": {
+    "id": "Ijazah Sarjana Hukum (S.H.)",
+    "en": "Bachelor of Laws Diploma (S.H.)"
+   },
+   "cat": "edu",
+   "logo": "assets/logo/uma.png"
+  },
+  {
+   "img": "assets/sertifikat/transkrip-1.jpg",
+   "pdf": "assets/dokumen/ijazah-transkrip.pdf",
+   "title": {
+    "id": "Transkrip Nilai (1/2)",
+    "en": "Academic Transcript (1/2)"
+   },
+   "cat": "edu",
+   "logo": "assets/logo/uma.png"
+  },
+  {
+   "img": "assets/sertifikat/transkrip-2.jpg",
+   "pdf": "assets/dokumen/ijazah-transkrip.pdf",
+   "title": {
+    "id": "Transkrip Nilai (2/2)",
+    "en": "Academic Transcript (2/2)"
+   },
+   "cat": "edu",
+   "logo": "assets/logo/uma.png"
+  },
+  {
+   "img": "assets/sertifikat/pkpa-peradi.jpg",
+   "pdf": "assets/dokumen/pkpa-peradi.pdf",
+   "title": {
+    "id": "Sertifikat PKPA Peradi",
+    "en": "PKPA Certificate (Peradi)"
+   },
+   "cat": "pro",
+   "logo": "assets/logo/peradi.png"
+  },
+  {
+   "img": "assets/sertifikat/sertifikat-vidio.jpg",
+   "pdf": "assets/dokumen/sertifikat-vidio.pdf",
+   "title": {
+    "id": "Magang Vidio × Kampus Merdeka",
+    "en": "Vidio × Kampus Merdeka Internship"
+   },
+   "cat": "pro",
+   "logo": "assets/logo/vidio.png"
+  },
+  {
+   "img": "assets/sertifikat/surat-magang-indonesia-recruiter.jpg",
+   "pdf": "assets/dokumen/surat-magang-indonesia-recruiter.pdf",
+   "title": {
+    "id": "Surat Keterangan Magang Indonesia Recruiter",
+    "en": "Indonesia Recruiter Internship Letter"
+   },
+   "cat": "pro",
+   "logo": "assets/logo/indonesia-recruiter.png"
+  },
+  {
+   "img": "assets/sertifikat/magang-bank-indonesia.jpg",
+   "pdf": "assets/dokumen/magang-bank-indonesia.pdf",
+   "title": {
+    "id": "Magang Bank Indonesia Sumut",
+    "en": "Bank Indonesia North Sumatra Internship"
+   },
+   "cat": "pro",
+   "logo": "assets/logo/bi.png"
+  },
+  {
+   "img": "assets/sertifikat/praktik-legal-drafting.jpg",
+   "pdf": "assets/dokumen/praktik-legal-drafting.pdf",
+   "title": {
+    "id": "Praktik Legal Drafting (89.0, A)",
+    "en": "Legal Drafting Practice (89.0, A)"
+   },
+   "cat": "aka",
+   "logo": "assets/logo/uma.png"
+  },
+  {
+   "img": "assets/sertifikat/praktik-mediator.jpg",
+   "pdf": "assets/dokumen/praktik-mediator.pdf",
+   "title": {
+    "id": "Praktik Mediator (90.0, A)",
+    "en": "Mediator Practice (90.0, A)"
+   },
+   "cat": "aka",
+   "logo": "assets/logo/uma.png"
+  },
+  {
+   "img": "assets/sertifikat/praktik-pembuatan-akta.jpg",
+   "pdf": "assets/dokumen/praktik-pembuatan-akta.pdf",
+   "title": {
+    "id": "Praktik Pembuatan Akta (87.5, A)",
+    "en": "Deed-Making Practice (87.5, A)"
+   },
+   "cat": "aka",
+   "logo": "assets/logo/uma.png"
+  },
+  {
+   "img": "assets/sertifikat/serifikat-bahasa-inggris.jpg",
+   "pdf": "assets/dokumen/serifikat-bahasa-inggris.pdf",
+   "title": {
+    "id": "Sertifikat Bahasa Inggris",
+    "en": "English Certificate"
+   },
+   "cat": "aka",
+   "logo": "assets/logo/uma.png"
+  },
+  {
+   "img": "assets/sertifikat/sertifikat-komputer.jpg",
+   "pdf": "assets/dokumen/sertifikat-komputer.pdf",
+   "title": {
+    "id": "Sertifikat Komputer",
+    "en": "Computer Certificate"
+   },
+   "cat": "aka",
+   "logo": "assets/logo/uma.png"
+  },
+  {
+   "img": "assets/sertifikat/kampus-mengajar-2.jpg",
+   "pdf": "assets/dokumen/kampus-mengajar-2.pdf",
+   "title": {
+    "id": "Kampus Mengajar Angkatan 2",
+    "en": "Kampus Mengajar Batch 2"
+   },
+   "cat": "pro",
+   "logo": "assets/logo/kampus-mengajar.png"
+  },
+  {
+   "img": "assets/sertifikat/piagam-genbi.jpg",
+   "pdf": "assets/dokumen/piagam-genbi.png",
+   "title": {
+    "id": "Piagam Anggota GenBI 2022–2023",
+    "en": "GenBI Member Award 2022–2023"
+   },
+   "cat": "org",
+   "logo": "assets/logo/genbi.png"
+  }
+ ],
+ "gallery": [
+  {
+   "src": "assets/img/wisuda.jpg",
+   "caption": {
+    "id": "Wisuda Universitas Medan Area, 25 November 2023",
+    "en": "Universitas Medan Area graduation, 25 November 2023"
+   }
+  },
+  {
+   "src": "assets/img/genbi-1.jpg",
+   "caption": {
+    "id": "Foto studio GenBI",
+    "en": "GenBI studio photo"
+   }
+  },
+  {
+   "src": "assets/img/genbi-2.jpg",
+   "caption": {
+    "id": "Foto studio GenBI",
+    "en": "GenBI studio photo"
+   }
+  },
+  {
+   "src": "assets/img/genbi-3.jpg",
+   "caption": {
+    "id": "Foto studio GenBI",
+    "en": "GenBI studio photo"
+   }
+  },
+  {
+   "src": "assets/img/genbi-4.jpg",
+   "caption": {
+    "id": "Foto studio GenBI",
+    "en": "GenBI studio photo"
+   }
+  },
+  {
+   "src": "assets/img/genbi-5.jpg",
+   "caption": {
+    "id": "Foto studio GenBI",
+    "en": "GenBI studio photo"
+   }
+  },
+  {
+   "src": "assets/img/genbi-6.jpg",
+   "caption": {
+    "id": "Foto studio GenBI",
+    "en": "GenBI studio photo"
+   }
+  },
+  {
+   "src": "assets/img/genbi-7.jpg",
+   "caption": {
+    "id": "Foto studio GenBI",
+    "en": "GenBI studio photo"
+   }
+  },
+  {
+   "src": "assets/img/genbi-8.jpg",
+   "caption": {
+    "id": "Foto studio GenBI",
+    "en": "GenBI studio photo"
+   }
+  },
+  {
+   "src": "assets/img/doc-1.jpg",
+   "caption": {
+    "id": "Dokumentasi kegiatan",
+    "en": "Activity documentation"
+   }
+  },
+  {
+   "src": "assets/img/doc-2.jpg",
+   "caption": {
+    "id": "Dokumentasi kegiatan",
+    "en": "Activity documentation"
+   }
+  },
+  {
+   "src": "assets/img/doc-3.jpg",
+   "caption": {
+    "id": "Dokumentasi kegiatan",
+    "en": "Activity documentation"
+   }
+  },
+  {
+   "src": "assets/img/doc-4.jpg",
+   "caption": {
+    "id": "Dokumentasi kegiatan",
+    "en": "Activity documentation"
+   }
+  },
+  {
+   "src": "assets/img/doc-5.jpg",
+   "caption": {
+    "id": "Dokumentasi kegiatan",
+    "en": "Activity documentation"
+   }
+  },
+  {
+   "src": "assets/img/doc-6.jpg",
+   "caption": {
+    "id": "Dokumentasi kegiatan",
+    "en": "Activity documentation"
+   }
+  },
+  {
+   "src": "assets/img/doc-7.jpg",
+   "caption": {
+    "id": "Dokumentasi kegiatan",
+    "en": "Activity documentation"
+   }
+  }
+ ],
+ "cvs": [
+  {
+   "file": "assets/cv/CV-HR-EN.pdf",
+   "label": {
+    "id": "CV HR / Talent Acquisition",
+    "en": "HR / Talent Acquisition CV"
+   },
+   "desc": {
+    "id": "Bahasa Inggris · PDF",
+    "en": "English · PDF"
+   },
+   "pages": [
+    "assets/cv/preview/hr-1.jpg",
+    "assets/cv/preview/hr-2.jpg"
+   ]
+  },
+  {
+   "file": "assets/cv/CV-Legal-EN.pdf",
+   "label": {
+    "id": "CV Legal Corporate",
+    "en": "Legal Corporate CV"
+   },
+   "desc": {
+    "id": "Bahasa Inggris · PDF",
+    "en": "English · PDF"
+   },
+   "pages": [
+    "assets/cv/preview/legal-1.jpg",
+    "assets/cv/preview/legal-2.jpg"
+   ]
+  }
+ ],
+ "gpa": {
+  "value": 3.86,
+  "max": 4,
+  "note": {
+   "id": "Lulus dengan pujian, Universitas Medan Area",
+   "en": "Graduated with honors, Universitas Medan Area"
+  }
+ },
+ "practice": [
+  {
+   "label": {
+    "id": "Praktik Mediator / Mediasi",
+    "en": "Mediator / Mediation Practice"
+   },
+   "value": 90.0,
+   "max": 100
+  },
+  {
+   "label": {
+    "id": "Praktik Legal Drafting (Perda)",
+    "en": "Legal Drafting Practice (Regional Regulation)"
+   },
+   "value": 89.0,
+   "max": 100
+  },
+  {
+   "label": {
+    "id": "Praktik Pembuatan Akta",
+    "en": "Deed-Making Practice"
+   },
+   "value": 87.5,
+   "max": 100
+  }
+ ],
+ "internship": [
+  {
+   "label": {
+    "id": "Kehadiran, update harian & target approach kandidat",
+    "en": "Attendance, daily updates & candidate approach target"
+   },
+   "value": 98,
+   "max": 100
+  },
+  {
+   "label": {
+    "id": "Kemampuan mewawancarai kandidat",
+    "en": "Candidate interviewing skill"
+   },
+   "value": 90,
+   "max": 100
+  },
+  {
+   "label": {
+    "id": "Kemampuan approach kandidat",
+    "en": "Candidate approach skill"
+   },
+   "value": 89,
+   "max": 100
+  },
+  {
+   "label": {
+    "id": "Konsistensi dalam bekerja",
+    "en": "Consistency at work"
+   },
+   "value": 95,
+   "max": 100
+  },
+  {
+   "label": {
+    "id": "Total nilai akhir",
+    "en": "Final total score"
+   },
+   "value": 93,
+   "max": 100
+  }
+ ],
+ "timeline": [
+  {
+   "label": {
+    "id": "Sarjana – Universitas Medan Area",
+    "en": "Bachelor's – Universitas Medan Area"
+   },
+   "start": "2019-01",
+   "end": "2023-12",
+   "kind": "edu"
+  },
+  {
+   "label": {
+    "id": "Kampus Mengajar Angkatan 2",
+    "en": "Kampus Mengajar Batch 2"
+   },
+   "start": "2021-08",
+   "end": "2021-12",
+   "kind": "work"
+  },
+  {
+   "label": {
+    "id": "Magang Vidio (Legal)",
+    "en": "Vidio Internship (Legal)"
+   },
+   "start": "2022-07",
+   "end": "2022-12",
+   "kind": "work"
+  },
+  {
+   "label": {
+    "id": "Magang Bank Indonesia Sumut",
+    "en": "Bank Indonesia N. Sumatra Internship"
+   },
+   "start": "2023-06",
+   "end": "2023-06",
+   "kind": "work"
+  },
+  {
+   "label": {
+    "id": "Magang Indonesia Recruiter",
+    "en": "Indonesia Recruiter Internship"
+   },
+   "start": "2025-03",
+   "end": "2025-07",
+   "kind": "work"
+  },
+  {
+   "label": {
+    "id": "Facility Officer, Merry Riana Group",
+    "en": "Facility Officer, Merry Riana Group"
+   },
+   "start": "2025-08",
+   "end": "2025-11",
+   "kind": "work"
+  },
+  {
+   "label": {
+    "id": "Pascasarjana – Universitas Sumatera Utara",
+    "en": "Postgraduate – Universitas Sumatera Utara"
+   },
+   "start": "2026-01",
+   "end": "now",
+   "kind": "edu"
+  }
+ ]
+}
